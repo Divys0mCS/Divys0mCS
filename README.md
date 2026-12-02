@@ -50,13 +50,11 @@ An AI pull request reviewer built as a GitHub App. It receives PR webhooks and p
 
 [View my GitHub contributions](https://github.com/Divys0mCS#contribution-graph).
 
-Optional contribution streak. Uncomment to enable.
 <p align="center">
   <img alt="GitHub contribution streak" src="https://streak-stats.demolab.com/?user=Divys0mCS&amp;theme=github-dark-blue&amp;hide_border=true" />
 </p>
 
 
-Optional contribution snake. Uncomment after your workflow has generated assets/github-snake.svg.
 <p align="center"><img alt="Animated snake on my GitHub contribution calendar" src="./assets/github-snake.svg" /></p>
 
 
