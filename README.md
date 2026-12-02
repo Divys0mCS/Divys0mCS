@@ -2,7 +2,7 @@
   <img width="100%" alt="Divy — Motorsport data and software" src="./profile-banner.png" />
 </p>
 
-<h1 align="center">Hey, I’m Sam 👋</h1>
+<h1 align="center">Hey, I’m Divy 👋</h1>
 
 <p align="center"><strong>CSE undergrad · Python & backend development · F1 telemetry</strong></p>
 
