@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="100%" alt="Sam — Motorsport data and software" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0D1117,55:172554,100:0891B2&amp;height=220&amp;section=header&amp;text=Sam&amp;fontColor=FFFFFF&amp;fontSize=70&amp;fontAlignY=38&amp;desc=Motorsport%20data%20%26%20software&amp;descAlignY=62&amp;descSize=19" />
+  <img width="100%" alt="Divy — Motorsport data and software" src="./profile-banner.png" />
 </p>
 
 <h1 align="center">Hey, I’m Sam 👋</h1>
@@ -55,8 +55,9 @@ An AI pull request reviewer built as a GitHub App. It receives PR webhooks and p
 </p>
 
 
-<p align="center"><img alt="Animated snake on my GitHub contribution calendar" src="./assets/github-snake.svg" /></p>
-
+<p align="center">
+  <img alt="Animated snake on my GitHub contribution calendar" src="https://raw.githubusercontent.com/Divys0mCS/Divys0mCS/output/github-snake.svg" />
+</p>
 
 <p align="center">
   <img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0D1117,55:172554,100:0891B2&amp;height=100&amp;section=footer" />
