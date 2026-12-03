@@ -62,3 +62,7 @@ An AI pull request reviewer built as a GitHub App. It receives PR webhooks and p
 <p align="center">
   <img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0D1117,55:172554,100:0891B2&amp;height=100&amp;section=footer" />
 </p>
+
+## 🎁 GitHub Wrapped 2026
+
+[![@Divys0mCS's GitHub Wrapped 2026](https://git-wrapped.com/api/github/wrapped-card?username=Divys0mCS&theme=0)](https://git-wrapped.com/2026/Divys0mCS)
