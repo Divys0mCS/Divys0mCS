@@ -4,7 +4,7 @@
 
 <h1 align="center">Hey, I’m Divy 👋</h1>
 
-<p align="center"><strong>CSE undergrad · Python & backend development · F1 telemetry</strong></p>
+<p align="center"><strong>CSE undergrad · Python & backend developer · F1 telemetry</strong></p>
 
 <!-- Optional profile view badge. Uncomment to enable.
 <p align="center"><img alt="Profile views" src="https://komarev.com/ghpvc/?username=Divys0mCS&amp;style=flat-square&amp;color=0891b2" /></p>
