@@ -7,6 +7,12 @@
 
 <p align="center"><strong>CSE undergrad · Python & backend developer · F1 telemetry</strong></p>
 
+<p align="center">
+  <a href="https://divysrivastava.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-0891B2?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio Website" />
+  </a>
+</p>
+
 <!-- Optional profile view badge. Uncomment to enable.
 <p align="center"><img alt="Profile views" src="https://komarev.com/ghpvc/?username=Divys0mCS&amp;style=flat-square&amp;color=0891b2" /></p>
 -->
@@ -14,6 +20,12 @@
 ## 🏁 About me
 
 I’m a computer science undergrad building Python backends and web dashboards. I’m especially interested in motorsport performance analysis and how telemetry can show where a driver gains or loses time.
+
+## 🌐 Personal portfolio
+
+An interactive, motorsport-inspired portfolio showcasing my projects, technical skills, development experience, and interests in software engineering.
+
+**Explore my portfolio:** [divysrivastava.vercel.app](https://divysrivastava.vercel.app/)
 
 ## 🧰 Tech stack
 
